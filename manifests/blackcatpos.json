@@ -1,14 +1,14 @@
 {
   "app_id": "blackcatpos",
-  "version": "1.2.9",
-  "version_number": 28,
+  "version": "1.2.10",
+  "version_number": 29,
   "windows": {
-    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/blackcatpos-v1.2.9/blackcatpos.windows.zip",
-    "sha256": "ed5ff565d097d9a67e83b5128065de4538043e78c289e920144642e64a9fc21c"
+    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/blackcatpos-v1.2.10/blackcatpos.windows.zip",
+    "sha256": "3e38b44c5b3f8d41d2dbf8ecfa0f6275ef44b0ced8af3fd16f507f6cc32c2254"
   },
   "linux": {
-    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/blackcatpos-v1.2.9/blackcatpos.linux.zip",
-    "sha256": "259ad3fafc6765ac9b11fb0cb0f3f478c035841e0f4024ee2c9c3da43c095f36"
+    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/blackcatpos-v1.2.10/blackcatpos.linux.zip",
+    "sha256": "a1d851ed1a99ddbef9c396a83af161b2648ad67402b09d4f3c12b2b6ab4593c2"
   },
   "delete": []
 }
