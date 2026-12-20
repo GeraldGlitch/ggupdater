@@ -1,14 +1,14 @@
 {
   "app_id": "myagents",
-  "version": "1.0.5",
-  "version_number": 6,
+  "version": "1.0.6",
+  "version_number": 7,
   "windows": {
-    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/myagents-v1.0.5/myagents.windows.zip",
-    "sha256": "16eea991e2572800d5f6fec6a1982522271705426e8ad867a7d638fa9e2d033b"
+    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/myagents-v1.0.6/myagents.windows.zip",
+    "sha256": "4dee1427fed1b80679bf12721cf08d8ba7b6b7e6a0be33fee5a8957e8ee7030e"
   },
   "linux": {
-    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/myagents-v1.0.5/myagents.linux.zip",
-    "sha256": "e33fb6c78b4b2f4748c333530dae89185c7c241c65259b1d73a18b8edad83d0d"
+    "url": "https://github.com/GeraldGlitch/ggupdater/releases/download/myagents-v1.0.6/myagents.linux.zip",
+    "sha256": "792518453bbfc6afb414a5261a4e65bb6359acbab557b4b65bb7f558b8884d23"
   },
   "delete": []
 }
